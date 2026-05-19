@@ -1,0 +1,12 @@
+2026-04-08 09:09:16,075 [INFO] ConnectedHedging: 🚀 Connected Hedging System initialized
+2026-04-08 09:09:16,075 [INFO] ConnectedHedging: 📊 Symbol: ENA_USDT
+2026-04-08 09:09:16,075 [INFO] ConnectedHedging: 💰 Nominal Range: $0.01-$0.1
+2026-04-08 09:09:16,075 [INFO] ConnectedHedging: 🎯 Profit Threshold: 0.2%
+2026-04-08 09:09:16,075 [INFO] ConnectedHedging: 🚀 Starting Connected 24/7 Hedging System
+2026-04-08 09:09:16,075 [INFO] ConnectedHedging: ⚠️  LIVE TRADING MODE - Real orders will be placed!
+2026-04-08 09:09:16,075 [INFO] ConnectedHedging: 🔊 Keep Gate.io exchange open to hear order sounds
+2026-04-08 09:09:16,075 [INFO] ConnectedHedging: 🔍 Testing full system connection...
+2026-04-08 09:09:16,075 [INFO] EnhancedGateIOClient: 🔍 Testing Gate.io connection...
+2026-04-08 09:09:20,277 [ERROR] EnhancedGateIOClient: ❌ Authentication failed - check API keys
+2026-04-08 09:09:20,278 [ERROR] ConnectedHedging: ❌ API connection failed: Private endpoint failed: Authentication failed - check API keys
+2026-04-08 09:09:20,278 [ERROR] ConnectedHedging: ❌ System connection failed - cannot start trading

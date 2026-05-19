@@ -1,0 +1,29 @@
+{
+  "subscription_level": "STANDARD",
+  "pro_score": 40,
+  "api_keys_found": 0,
+  "tools_available": 15,
+  "advanced_features": 11,
+  "assessment_date": "2026-04-07T08:33:42.921804",
+  "capabilities": {
+    "File Operations": "\u2705 Full access",
+    "Database Management": "\u2705 Full access",
+    "Web Integration": "\u2705 Full access",
+    "API Development": "\u2705 Full access",
+    "Data Analysis": "\u2705 Full access",
+    "Automation": "\u2705 Full access",
+    "Multi-threading": "\u2705 Available",
+    "Background Tasks": "\u2705 Available",
+    "Memory System": "\u2705 Available",
+    "Error Recovery": "\u2705 Available"
+  },
+  "limitations": [
+    "\u274c No direct internet browsing (limited to API calls)",
+    "\u274c No file system access outside Downloads",
+    "\u274c No system-level admin access",
+    "\u274c No external service installation",
+    "\u274c No persistent storage across sessions",
+    "\u274c No direct database access to external services"
+  ],
+  "recommendation": "You have STANDARD access - consider upgrading for more features"
+}

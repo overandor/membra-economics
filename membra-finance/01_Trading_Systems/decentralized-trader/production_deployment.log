@@ -1,0 +1,47 @@
+2026-04-01 09:15:14,240 - INFO - 🚀 Production Mining System Initialized
+2026-04-01 09:15:14,240 - INFO - 🖥️  CPU Cores: 18, Threads: 16
+2026-04-01 09:15:14,240 - INFO - 💰 Base Reward: 10000 lamports
+2026-04-01 09:15:14,241 - INFO - 🚀 Starting Production Mining Deployment
+2026-04-01 09:15:14,359 - INFO - 🌐 Production Dashboard: http://localhost:8088
+2026-04-01 09:15:19,374 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8088
+ * Running on http://192.168.1.45:8088
+2026-04-01 09:15:19,374 - INFO - [33mPress CTRL+C to quit[0m
+2026-04-01 09:15:20,259 - INFO - 127.0.0.1 - - [01/Apr/2026 09:15:20] "GET / HTTP/1.1" 200 -
+2026-04-01 09:15:20,459 - INFO - 127.0.0.1 - - [01/Apr/2026 09:15:20] "GET /api/production/stats HTTP/1.1" 200 -
+2026-04-01 09:15:20,561 - INFO - 127.0.0.1 - - [01/Apr/2026 09:15:20] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-01 09:15:22,577 - ERROR - ❌ Wallet creation failed: 'solders.keypair.Keypair' object has no attribute 'to_base58_string'
+2026-04-01 09:15:22,577 - INFO - 127.0.0.1 - - [01/Apr/2026 09:15:22] "[35m[1mPOST /api/production/start HTTP/1.1[0m" 500 -
+2026-04-01 09:15:24,852 - ERROR - ❌ Wallet creation failed: 'solders.keypair.Keypair' object has no attribute 'to_base58_string'
+2026-04-01 09:15:24,852 - INFO - 127.0.0.1 - - [01/Apr/2026 09:15:24] "[35m[1mPOST /api/production/wallet/create HTTP/1.1[0m" 500 -
+2026-04-01 09:15:31,102 - ERROR - ❌ Wallet creation failed: 'solders.keypair.Keypair' object has no attribute 'to_base58_string'
+2026-04-01 09:15:31,103 - INFO - 127.0.0.1 - - [01/Apr/2026 09:15:31] "[35m[1mPOST /api/production/start HTTP/1.1[0m" 500 -
+2026-04-01 09:15:49,093 - ERROR - ❌ Wallet creation failed: 'solders.keypair.Keypair' object has no attribute 'to_base58_string'
+2026-04-01 09:15:49,093 - INFO - 127.0.0.1 - - [01/Apr/2026 09:15:49] "[35m[1mPOST /api/production/start HTTP/1.1[0m" 500 -
+2026-04-01 09:15:50,272 - ERROR - ❌ Wallet creation failed: 'solders.keypair.Keypair' object has no attribute 'to_base58_string'
+2026-04-01 09:15:50,272 - INFO - 127.0.0.1 - - [01/Apr/2026 09:15:50] "[35m[1mPOST /api/production/wallet/create HTTP/1.1[0m" 500 -
+2026-04-01 09:15:51,329 - ERROR - ❌ Wallet creation failed: 'solders.keypair.Keypair' object has no attribute 'to_base58_string'
+2026-04-01 09:15:51,329 - INFO - 127.0.0.1 - - [01/Apr/2026 09:15:51] "[35m[1mPOST /api/production/wallet/create HTTP/1.1[0m" 500 -
+2026-04-01 09:15:51,894 - ERROR - ❌ Wallet creation failed: 'solders.keypair.Keypair' object has no attribute 'to_base58_string'
+2026-04-01 09:15:51,894 - INFO - 127.0.0.1 - - [01/Apr/2026 09:15:51] "[35m[1mPOST /api/production/wallet/create HTTP/1.1[0m" 500 -
+2026-04-01 09:15:52,119 - ERROR - ❌ Wallet creation failed: 'solders.keypair.Keypair' object has no attribute 'to_base58_string'
+2026-04-01 09:15:52,119 - INFO - 127.0.0.1 - - [01/Apr/2026 09:15:52] "[35m[1mPOST /api/production/wallet/create HTTP/1.1[0m" 500 -
+2026-04-01 09:15:52,336 - ERROR - ❌ Wallet creation failed: 'solders.keypair.Keypair' object has no attribute 'to_base58_string'
+2026-04-01 09:15:52,336 - INFO - 127.0.0.1 - - [01/Apr/2026 09:15:52] "[35m[1mPOST /api/production/wallet/create HTTP/1.1[0m" 500 -
+2026-04-01 09:15:52,552 - ERROR - ❌ Wallet creation failed: 'solders.keypair.Keypair' object has no attribute 'to_base58_string'
+2026-04-01 09:15:52,552 - INFO - 127.0.0.1 - - [01/Apr/2026 09:15:52] "[35m[1mPOST /api/production/wallet/create HTTP/1.1[0m" 500 -
+2026-04-01 09:15:52,777 - ERROR - ❌ Wallet creation failed: 'solders.keypair.Keypair' object has no attribute 'to_base58_string'
+2026-04-01 09:15:52,777 - INFO - 127.0.0.1 - - [01/Apr/2026 09:15:52] "[35m[1mPOST /api/production/wallet/create HTTP/1.1[0m" 500 -
+2026-04-01 09:15:52,994 - ERROR - ❌ Wallet creation failed: 'solders.keypair.Keypair' object has no attribute 'to_base58_string'
+2026-04-01 09:15:52,995 - INFO - 127.0.0.1 - - [01/Apr/2026 09:15:52] "[35m[1mPOST /api/production/wallet/create HTTP/1.1[0m" 500 -
+2026-04-01 09:15:55,320 - ERROR - ❌ Wallet creation failed: 'solders.keypair.Keypair' object has no attribute 'to_base58_string'
+2026-04-01 09:15:55,320 - INFO - 127.0.0.1 - - [01/Apr/2026 09:15:55] "[35m[1mPOST /api/production/wallet/create HTTP/1.1[0m" 500 -
+2026-04-01 09:15:55,846 - ERROR - ❌ Wallet creation failed: 'solders.keypair.Keypair' object has no attribute 'to_base58_string'
+2026-04-01 09:15:55,847 - INFO - 127.0.0.1 - - [01/Apr/2026 09:15:55] "[35m[1mPOST /api/production/wallet/create HTTP/1.1[0m" 500 -
+2026-04-01 09:15:56,069 - ERROR - ❌ Wallet creation failed: 'solders.keypair.Keypair' object has no attribute 'to_base58_string'
+2026-04-01 09:15:56,069 - INFO - 127.0.0.1 - - [01/Apr/2026 09:15:56] "[35m[1mPOST /api/production/wallet/create HTTP/1.1[0m" 500 -
+2026-04-01 09:16:14,411 - ERROR - ❌ Wallet creation failed: 'solders.keypair.Keypair' object has no attribute 'to_base58_string'
+2026-04-01 09:16:14,412 - INFO - 127.0.0.1 - - [01/Apr/2026 09:16:14] "[35m[1mPOST /api/production/wallet/create HTTP/1.1[0m" 500 -
+2026-04-01 09:16:14,543 - ERROR - ❌ Wallet creation failed: 'solders.keypair.Keypair' object has no attribute 'to_base58_string'
+2026-04-01 09:16:14,543 - INFO - 127.0.0.1 - - [01/Apr/2026 09:16:14] "[35m[1mPOST /api/production/wallet/create HTTP/1.1[0m" 500 -

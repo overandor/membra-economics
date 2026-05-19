@@ -1,0 +1,48 @@
+{
+  "RDNT/USDT:USDT": {
+    "long_leg": {
+      "contracts": 442.0,
+      "entry": 0.0019015,
+      "timestamp": 1776971961.2398999,
+      "filled": true,
+      "dca_rounds": 0
+    },
+    "short_leg": {
+      "contracts": 442.0,
+      "entry": 0.001859,
+      "timestamp": 1776971961.2398999,
+      "filled": true,
+      "dca_rounds": 0
+    },
+    "hedge_open_time": 1776971961.2398999,
+    "harvests": 0,
+    "exit_attempts": 0,
+    "exit_fills": 0,
+    "total_expected_profit": 0,
+    "total_realized_profit": 0,
+    "last_exit_time": 0
+  },
+  "NTRN/USDT:USDT": {
+    "long_leg": {
+      "contracts": 0,
+      "entry": 0,
+      "timestamp": 0,
+      "filled": false,
+      "dca_rounds": 0
+    },
+    "short_leg": {
+      "contracts": 148.0,
+      "entry": 0.002787905405,
+      "timestamp": 1776971961.239913,
+      "filled": true,
+      "dca_rounds": 0
+    },
+    "hedge_open_time": 1776971961.239913,
+    "harvests": 0,
+    "exit_attempts": 0,
+    "exit_fills": 0,
+    "total_expected_profit": 0,
+    "total_realized_profit": 0,
+    "last_exit_time": 0
+  }
+}

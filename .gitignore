@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build artifacts
+target/
+dist/
+build/
+*.egg-info/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Data (large files not suitable for git)
+data-assets/training_data/
+data-assets/membra_corpus/
+membra-finance/06_Projects/config_data_files/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Embedded repos (have their own GitHub repos)
+membra-finance/06_Projects/Membra_kpi/
+membra-finance/membra-finance-oracle/backend/
+membra-finance/membra-finance-oracle/frontend/
+membra-finance/membra-qr-gateway/
+membra-finance/membramoney/

@@ -1,0 +1,89 @@
+2026-04-01 09:02:44,038 - INFO - 🌞 Starting Solar Profit Cube Transformation System
+2026-04-01 09:02:44,039 - INFO - 🌞 Solar Profit Cube Initialized
+2026-04-01 09:02:44,039 - INFO - 🔋 Max Wallets: 1000
+2026-04-01 09:02:44,039 - INFO - ⚡ Energy Rate: 1000/s
+2026-04-01 09:02:44,039 - INFO - 💰 Conversion Rate: 0.001
+2026-04-01 09:02:44,039 - INFO - 🌐 Starting API server on port 8086
+2026-04-01 09:02:49,053 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8086
+ * Running on http://192.168.1.45:8086
+2026-04-01 09:02:49,053 - INFO - [33mPress CTRL+C to quit[0m
+2026-04-01 09:02:53,908 - INFO - 127.0.0.1 - - [01/Apr/2026 09:02:53] "OPTIONS /api/solar/stats HTTP/1.1" 200 -
+2026-04-01 09:02:53,910 - INFO - 127.0.0.1 - - [01/Apr/2026 09:02:53] "GET /api/solar/stats HTTP/1.1" 200 -
+2026-04-01 09:02:53,919 - INFO - 127.0.0.1 - - [01/Apr/2026 09:02:53] "OPTIONS /api/solar/wallets HTTP/1.1" 200 -
+2026-04-01 09:02:53,921 - INFO - 127.0.0.1 - - [01/Apr/2026 09:02:53] "GET /api/solar/wallets HTTP/1.1" 200 -
+2026-04-01 09:02:53,925 - INFO - 127.0.0.1 - - [01/Apr/2026 09:02:53] "OPTIONS /api/solar/api_keys HTTP/1.1" 200 -
+2026-04-01 09:02:53,927 - INFO - 127.0.0.1 - - [01/Apr/2026 09:02:53] "GET /api/solar/api_keys HTTP/1.1" 200 -
+2026-04-01 09:03:09,712 - INFO - 127.0.0.1 - - [01/Apr/2026 09:03:09] "OPTIONS /api/solar/start HTTP/1.1" 200 -
+2026-04-01 09:03:09,714 - ERROR - Exception on /api/solar/start [POST]
+Traceback (most recent call last):
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 976, in ensure_sync
+    return self.async_to_sync(func)
+           ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 997, in async_to_sync
+    raise RuntimeError(
+        "Install Flask with the 'async' extra in order to use async views."
+    ) from None
+RuntimeError: Install Flask with the 'async' extra in order to use async views.
+2026-04-01 09:03:09,719 - INFO - 127.0.0.1 - - [01/Apr/2026 09:03:09] "[35m[1mPOST /api/solar/start HTTP/1.1[0m" 500 -
+2026-04-01 09:03:11,236 - INFO - 127.0.0.1 - - [01/Apr/2026 09:03:11] "OPTIONS /api/solar/start HTTP/1.1" 200 -
+2026-04-01 09:03:11,237 - ERROR - Exception on /api/solar/start [POST]
+Traceback (most recent call last):
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 976, in ensure_sync
+    return self.async_to_sync(func)
+           ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 997, in async_to_sync
+    raise RuntimeError(
+        "Install Flask with the 'async' extra in order to use async views."
+    ) from None
+RuntimeError: Install Flask with the 'async' extra in order to use async views.
+2026-04-01 09:03:11,237 - INFO - 127.0.0.1 - - [01/Apr/2026 09:03:11] "[35m[1mPOST /api/solar/start HTTP/1.1[0m" 500 -
+2026-04-01 09:10:34,576 - INFO - 127.0.0.1 - - [01/Apr/2026 09:10:34] "OPTIONS /api/solar/start HTTP/1.1" 200 -
+2026-04-01 09:10:34,578 - ERROR - Exception on /api/solar/start [POST]
+Traceback (most recent call last):
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 976, in ensure_sync
+    return self.async_to_sync(func)
+           ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 997, in async_to_sync
+    raise RuntimeError(
+        "Install Flask with the 'async' extra in order to use async views."
+    ) from None
+RuntimeError: Install Flask with the 'async' extra in order to use async views.
+2026-04-01 09:10:34,578 - INFO - 127.0.0.1 - - [01/Apr/2026 09:10:34] "[35m[1mPOST /api/solar/start HTTP/1.1[0m" 500 -

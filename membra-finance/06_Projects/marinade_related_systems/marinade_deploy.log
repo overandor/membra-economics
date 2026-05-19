@@ -1,0 +1,18 @@
+2026-04-04 08:40:13,198 - INFO - 🚀 Marinade Deploy System Initialized
+2026-04-04 08:40:13,198 - INFO - 🌐 API: https://snapshots-api.marinade.finance/v1/stakers/ns/all
+2026-04-04 08:40:13,198 - INFO - 💾 Database: marinade_deploy.db
+2026-04-04 08:40:13,198 - INFO - 🚀 Starting Marinade Deploy System on port 8095
+2026-04-04 08:40:13,198 - INFO - 🌐 Dashboard: http://localhost:8095
+2026-04-04 08:40:13,369 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8095
+ * Running on http://192.168.1.45:8095
+2026-04-04 08:40:13,371 - INFO - [33mPress CTRL+C to quit[0m
+2026-04-04 08:40:13,483 - INFO - 127.0.0.1 - - [04/Apr/2026 08:40:13] "GET / HTTP/1.1" 200 -
+2026-04-04 08:40:13,687 - INFO - 127.0.0.1 - - [04/Apr/2026 08:40:13] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-04 08:40:17,365 - INFO - 127.0.0.1 - - [04/Apr/2026 08:40:17] "[31m[1mGET /api/collect HTTP/1.1[0m" 405 -
+2026-04-04 08:40:23,782 - INFO - 🎯 Found 0 wallets $0->$20K+ in 90 days
+2026-04-04 08:40:23,783 - INFO - 127.0.0.1 - - [04/Apr/2026 08:40:23] "GET /api/0-to-20k HTTP/1.1" 200 -
+2026-04-04 08:40:24,698 - INFO - 127.0.0.1 - - [04/Apr/2026 08:40:24] "GET /api/top-performers HTTP/1.1" 200 -
+2026-04-04 08:40:26,340 - INFO - 127.0.0.1 - - [04/Apr/2026 08:40:26] "[31m[1mGET /api/collect HTTP/1.1[0m" 405 -
+2026-04-04 08:40:27,282 - INFO - 127.0.0.1 - - [04/Apr/2026 08:40:27] "[31m[1mGET /api/collect HTTP/1.1[0m" 405 -

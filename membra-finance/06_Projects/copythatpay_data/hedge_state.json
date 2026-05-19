@@ -1,0 +1,48 @@
+{
+  "NTRN/USDT:USDT": {
+    "long_leg": {
+      "contracts": 10.0,
+      "entry": 0.00302,
+      "timestamp": 1776965728.4399529,
+      "filled": true,
+      "dca_rounds": 0
+    },
+    "short_leg": {
+      "contracts": 10.0,
+      "entry": 0.002930833334,
+      "timestamp": 1776965728.4399529,
+      "filled": true,
+      "dca_rounds": 0
+    },
+    "hedge_open_time": 1776965728.4399529,
+    "harvests": 0,
+    "exit_attempts": 0,
+    "exit_fills": 0,
+    "total_expected_profit": 0,
+    "total_realized_profit": 0,
+    "last_exit_time": 0
+  },
+  "FIO/USDT:USDT": {
+    "long_leg": {
+      "contracts": 13.0,
+      "entry": 0.001,
+      "timestamp": 1776965728.439966,
+      "filled": true,
+      "dca_rounds": 0
+    },
+    "short_leg": {
+      "contracts": 13.0,
+      "entry": 0.00099,
+      "timestamp": 1776965728.439966,
+      "filled": true,
+      "dca_rounds": 0
+    },
+    "hedge_open_time": 1776965728.439966,
+    "harvests": 0,
+    "exit_attempts": 0,
+    "exit_fills": 0,
+    "total_expected_profit": 0,
+    "total_realized_profit": 0,
+    "last_exit_time": 0
+  }
+}

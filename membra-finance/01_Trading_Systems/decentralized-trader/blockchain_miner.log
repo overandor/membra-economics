@@ -1,0 +1,113 @@
+2026-04-01 08:52:13,178 - INFO - 🚀 Starting Real Solana Blockchain Miner Trader
+2026-04-01 08:52:13,182 - INFO - 🔥 Real Solana Miner Trader Initialized
+2026-04-01 08:52:13,182 - INFO - 🌐 RPC: https://api.mainnet-beta.solana.com
+2026-04-01 08:52:13,182 - INFO - 💼 Target: 100 wallets
+2026-04-01 08:52:13,182 - INFO - ⏰ Wallet Creation: Every 10.0 minutes
+2026-04-01 08:52:13,182 - INFO - 🌐 Starting API server on port 8085
+2026-04-01 08:52:18,193 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8085
+ * Running on http://192.168.1.45:8085
+2026-04-01 08:52:18,193 - INFO - [33mPress CTRL+C to quit[0m
+2026-04-01 08:53:05,398 - INFO - 127.0.0.1 - - [01/Apr/2026 08:53:05] "OPTIONS /api/blockchain/stats HTTP/1.1" 200 -
+2026-04-01 08:53:05,399 - INFO - 127.0.0.1 - - [01/Apr/2026 08:53:05] "GET /api/blockchain/stats HTTP/1.1" 200 -
+2026-04-01 08:53:05,405 - INFO - 127.0.0.1 - - [01/Apr/2026 08:53:05] "OPTIONS /api/blockchain/wallets HTTP/1.1" 200 -
+2026-04-01 08:53:05,407 - INFO - 127.0.0.1 - - [01/Apr/2026 08:53:05] "GET /api/blockchain/wallets HTTP/1.1" 200 -
+2026-04-01 08:53:05,410 - INFO - 127.0.0.1 - - [01/Apr/2026 08:53:05] "OPTIONS /api/blockchain/transactions HTTP/1.1" 200 -
+2026-04-01 08:53:05,412 - INFO - 127.0.0.1 - - [01/Apr/2026 08:53:05] "GET /api/blockchain/transactions HTTP/1.1" 200 -
+2026-04-01 08:53:08,642 - INFO - 127.0.0.1 - - [01/Apr/2026 08:53:08] "OPTIONS /api/blockchain/start HTTP/1.1" 200 -
+2026-04-01 08:53:08,644 - ERROR - Exception on /api/blockchain/start [POST]
+Traceback (most recent call last):
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 976, in ensure_sync
+    return self.async_to_sync(func)
+           ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 997, in async_to_sync
+    raise RuntimeError(
+        "Install Flask with the 'async' extra in order to use async views."
+    ) from None
+RuntimeError: Install Flask with the 'async' extra in order to use async views.
+2026-04-01 08:53:08,647 - INFO - 127.0.0.1 - - [01/Apr/2026 08:53:08] "[35m[1mPOST /api/blockchain/start HTTP/1.1[0m" 500 -
+2026-04-01 08:53:23,230 - INFO - 127.0.0.1 - - [01/Apr/2026 08:53:23] "OPTIONS /api/blockchain/start HTTP/1.1" 200 -
+2026-04-01 08:53:23,231 - ERROR - Exception on /api/blockchain/start [POST]
+Traceback (most recent call last):
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 976, in ensure_sync
+    return self.async_to_sync(func)
+           ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 997, in async_to_sync
+    raise RuntimeError(
+        "Install Flask with the 'async' extra in order to use async views."
+    ) from None
+RuntimeError: Install Flask with the 'async' extra in order to use async views.
+2026-04-01 08:53:23,232 - INFO - 127.0.0.1 - - [01/Apr/2026 08:53:23] "[35m[1mPOST /api/blockchain/start HTTP/1.1[0m" 500 -
+2026-04-01 08:53:24,188 - INFO - 127.0.0.1 - - [01/Apr/2026 08:53:24] "OPTIONS /api/blockchain/start HTTP/1.1" 200 -
+2026-04-01 08:53:24,189 - ERROR - Exception on /api/blockchain/start [POST]
+Traceback (most recent call last):
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 976, in ensure_sync
+    return self.async_to_sync(func)
+           ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 997, in async_to_sync
+    raise RuntimeError(
+        "Install Flask with the 'async' extra in order to use async views."
+    ) from None
+RuntimeError: Install Flask with the 'async' extra in order to use async views.
+2026-04-01 08:53:24,190 - INFO - 127.0.0.1 - - [01/Apr/2026 08:53:24] "[35m[1mPOST /api/blockchain/start HTTP/1.1[0m" 500 -
+2026-04-01 09:10:39,290 - INFO - 127.0.0.1 - - [01/Apr/2026 09:10:39] "OPTIONS /api/blockchain/start HTTP/1.1" 200 -
+2026-04-01 09:10:39,293 - ERROR - Exception on /api/blockchain/start [POST]
+Traceback (most recent call last):
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask_cors/extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 976, in ensure_sync
+    return self.async_to_sync(func)
+           ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/alep/miniconda3/lib/python3.13/site-packages/flask/app.py", line 997, in async_to_sync
+    raise RuntimeError(
+        "Install Flask with the 'async' extra in order to use async views."
+    ) from None
+RuntimeError: Install Flask with the 'async' extra in order to use async views.
+2026-04-01 09:10:39,294 - INFO - 127.0.0.1 - - [01/Apr/2026 09:10:39] "[35m[1mPOST /api/blockchain/start HTTP/1.1[0m" 500 -
